@@ -1,0 +1,5 @@
+node_module -> kutibxonalarni saqlap turadigon papka
+
+public -> rasmlar yoki fontlarni saqlap turadigon papka
+
+.gitignore -> buni ichida yozilgan papkalar githapga push bolmaydi 
